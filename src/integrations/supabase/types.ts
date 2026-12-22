@@ -23,6 +23,7 @@ export type Database = {
           message: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -50,6 +51,7 @@ export type Database = {
           movie_id: string | null
           series_id: string | null
         }
+        ComputedFields: never
         Insert: {
           character_name?: string | null
           created_at?: string
@@ -95,6 +97,7 @@ export type Database = {
           user_code: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           banned_at?: string
           banned_by: string
@@ -127,6 +130,7 @@ export type Database = {
           ip_address: string
           reason: string | null
         }
+        ComputedFields: never
         Insert: {
           blocked_at?: string
           expires_at: string
@@ -154,6 +158,7 @@ export type Database = {
           user_id: string | null
           user_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           episode_id?: string | null
@@ -203,6 +208,7 @@ export type Database = {
           title: string
           tmdb_id: number | null
         }
+        ComputedFields: never
         Insert: {
           content_id?: string | null
           content_type: string
@@ -234,6 +240,7 @@ export type Database = {
           notification_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           dismissed_at?: string
           id?: string
@@ -265,6 +272,7 @@ export type Database = {
           series_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           episode_id: string
@@ -313,6 +321,7 @@ export type Database = {
           title: string | null
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -359,6 +368,7 @@ export type Database = {
           series_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -397,6 +407,7 @@ export type Database = {
           series_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -426,6 +437,7 @@ export type Database = {
           linked_user_id: string
           primary_user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -452,6 +464,7 @@ export type Database = {
           thumbnail: string | null
           title: string
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           created_at?: string
@@ -495,6 +508,7 @@ export type Database = {
           video_url: string | null
           video_url_part2: string | null
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           cover?: string | null
@@ -543,6 +557,7 @@ export type Database = {
           user_code: string
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -573,6 +588,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -623,6 +639,7 @@ export type Database = {
           title: string
           tmdb_id: number | null
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           created_at?: string
@@ -660,6 +677,7 @@ export type Database = {
           updated_at: string
           value: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           key: string
@@ -683,6 +701,7 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -710,6 +729,7 @@ export type Database = {
           movie_id: string | null
           subtitle_url: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           episode_id?: string | null
@@ -757,6 +777,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -792,6 +813,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -818,6 +840,7 @@ export type Database = {
           user_code: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           added_by: string
           allow_devtools?: boolean | null
@@ -851,6 +874,7 @@ export type Database = {
           user_id: string
           watched_at: string
         }
+        ComputedFields: never
         Insert: {
           completed?: boolean | null
           episode_id: string
@@ -886,6 +910,7 @@ export type Database = {
           user_id: string
           watched_at: string
         }
+        ComputedFields: never
         Insert: {
           completed?: boolean | null
           id?: string
@@ -917,7 +942,7 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      generate_user_code: { Args: never; Returns: string }
+      generate_user_code: { Args: Record<PropertyKey, never>; Returns: string }
       get_auth_email_by_username: {
         Args: { _username: string }
         Returns: string
